@@ -1,0 +1,690 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<meta name="description" content="Short-Form Video Prompt & Script Pack for Small Businesses — ready-to-use prompts, scripts, hooks and posting plans. One-time purchase, instant digital download." />
+<link rel="icon" href="data:," />
+<title>FrameScript — Short-Form Video Prompt &amp; Script Pack for Small Businesses</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f4f6f8; --surface:#ffffff; --surface-2:#eef1f5; --ink:#101828; --ink-2:#344054;
+    --muted:#667085; --line:#dde3ea; --accent:#4338ca; --accent-ink:#ffffff; --accent-soft:#eef0ff;
+    --amber:#b54708; --amber-soft:#fffaeb; --green:#067647; --green-soft:#ecfdf3;
+    --hero-a:#171233; --hero-b:#312e81; --hero-ink:#f5f3ff; --hero-muted:#c7d2fe;
+    --shadow:0 24px 60px rgba(16,24,40,.14); --radius:18px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0b101c; --surface:#121a2b; --surface-2:#182238; --ink:#f2f4f7; --ink-2:#d0d5dd;
+      --muted:#98a2b3; --line:#26324a; --accent:#818cf8; --accent-ink:#12102e; --accent-soft:#1e2148;
+      --amber:#fdb022; --amber-soft:#2a2110; --green:#32d583; --green-soft:#0d2b1d;
+      --hero-a:#0d0a24; --hero-b:#1e1b4b; --shadow:0 24px 60px rgba(0,0,0,.45);
+    }
+  }
+  *{box-sizing:border-box}
+  @media (prefers-reduced-motion: reduce){ *{transition:none!important} }
+  section[id]{scroll-margin-top:96px}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+  h1,h2,h3{font-family:"Sora","Manrope",sans-serif;line-height:1.15;margin:0;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--accent)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+  button,[role="button"],summary{min-height:44px}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+
+  /* Header */
+  header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:"Sora",sans-serif;font-weight:800;font-size:1.15rem;min-height:44px}
+  .brand-mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--hero-b),#7c3aed);display:grid;place-items:center;color:#fff;flex:none}
+  .brand small{display:block;font-family:"Manrope",sans-serif;font-weight:600;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  .nav-links{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
+  .nav-links a{color:var(--ink-2);text-decoration:none;font-weight:600;font-size:.95rem;padding:10px 12px;border-radius:10px;display:inline-flex;align-items:center;min-height:44px}
+  .nav-links a:hover{background:var(--surface-2);color:var(--ink)}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid transparent;border-radius:12px;padding:12px 22px;font:inherit;font-weight:800;font-size:.98rem;text-decoration:none;cursor:pointer;transition:transform .15s ease,background .15s ease}
+  .btn-primary{background:var(--accent);color:var(--accent-ink)}
+  .btn-primary:hover{transform:translateY(-1px)}
+  .btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+  .btn-ghost:hover{background:var(--surface-2)}
+  .btn[disabled]{background:var(--surface-2);color:var(--muted);border-color:var(--line);cursor:not-allowed;transform:none}
+
+  /* Hero */
+  .hero{background:linear-gradient(150deg,var(--hero-a),var(--hero-b) 70%,#4c1d95);color:var(--hero-ink);overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding-top:64px;padding-bottom:72px}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.8rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--hero-muted);border:1px solid rgba(199,210,254,.35);border-radius:999px;padding:7px 14px;margin-bottom:20px}
+  .hero h1{font-size:clamp(2rem,5.2vw,3.4rem);font-weight:800}
+  .hero h1 .hl{color:#fbbf24}
+  .hero .lede{margin-top:18px;font-size:1.12rem;color:var(--hero-muted);max-width:34rem}
+  .hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+  .hero .btn-primary{background:#fbbf24;color:#1c1403}
+  .hero .btn-ghost{color:var(--hero-ink);border-color:rgba(199,210,254,.4)}
+  .hero .btn-ghost:hover{background:rgba(255,255,255,.08)}
+  .hero-facts{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px;font-size:.92rem;color:var(--hero-muted);font-weight:600}
+  .hero-facts span{display:inline-flex;gap:7px;align-items:center}
+  .hero-facts svg{color:#34d399;flex:none}
+
+  /* Product mockup */
+  .pack{position:relative;max-width:460px;margin:0 auto;width:100%}
+  .sheet{background:var(--surface);color:var(--ink);border-radius:16px;box-shadow:var(--shadow);padding:26px 26px 22px;position:relative;z-index:2}
+  .sheet-back{position:absolute;inset:0;transform:rotate(3.5deg) translate(14px,10px);background:#e0e7ff;border-radius:16px;z-index:1}
+  .sheet-back2{position:absolute;inset:0;transform:rotate(-2.5deg) translate(-12px,14px);background:#fef3c7;border-radius:16px;z-index:0}
+  .sheet-tag{display:inline-block;background:var(--accent-soft);color:var(--accent);font-size:.72rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;border-radius:999px;padding:5px 11px}
+  .sheet h3{font-size:1.28rem;margin:12px 0 4px}
+  .sheet .sub{color:var(--muted);font-size:.92rem}
+  .script-lines{margin-top:18px;border-top:1px dashed var(--line);padding-top:16px;display:grid;gap:12px}
+  .script-lines div{display:grid;grid-template-columns:64px 1fr;gap:12px;font-size:.92rem}
+  .script-lines time{font-weight:800;color:var(--accent);font-variant-numeric:tabular-nums}
+  .script-lines p{color:var(--ink-2)}
+  .sheet-foot{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}
+  .chip{font-size:.78rem;font-weight:700;background:var(--surface-2);border:1px solid var(--line);border-radius:999px;padding:6px 12px;color:var(--ink-2)}
+
+  section{padding:72px 0}
+  .sec-head{max-width:42rem;margin-bottom:40px}
+  .sec-head h2{font-size:clamp(1.6rem,3.6vw,2.3rem);font-weight:800}
+  .sec-head p{margin-top:12px;color:var(--muted);font-size:1.05rem}
+  .kicker{font-size:.8rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);margin-bottom:12px}
+
+  .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+  .card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  .card .icon{width:44px;height:44px;border-radius:12px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;margin-bottom:16px}
+  .card h3{font-size:1.08rem;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:.96rem}
+  .card .count{font-family:"Sora",sans-serif;font-weight:800;font-size:1.5rem;color:var(--ink);display:block;margin-bottom:2px}
+
+  .band{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .sample-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .sample{background:var(--bg);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  .sample .tag{font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--amber)}
+  .sample h3{margin:8px 0 14px;font-size:1.12rem}
+  .sample ol{margin:0;padding-left:1.25rem;color:var(--ink-2);display:grid;gap:8px;font-size:.97rem}
+  .sample blockquote{margin:0;color:var(--ink-2);font-size:.97rem;border-left:3px solid var(--accent);padding-left:16px}
+  .sample .note{margin-top:14px;font-size:.88rem;color:var(--muted)}
+
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:step}
+  .step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+  .step .num{width:38px;height:38px;border-radius:50%;background:var(--accent);color:var(--accent-ink);font-family:"Sora",sans-serif;font-weight:800;display:grid;place-items:center;margin-bottom:16px}
+  .step h3{font-size:1.05rem;margin-bottom:8px}
+  .step p{color:var(--muted);font-size:.96rem}
+
+  /* Pricing */
+  .plans{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:stretch;max-width:880px;margin:0 auto}
+  .plan{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:34px;display:flex;flex-direction:column}
+  .plan.featured{border:2px solid var(--accent);box-shadow:var(--shadow);position:relative}
+  .plan .badge{position:absolute;top:-14px;left:34px;background:var(--accent);color:var(--accent-ink);font-size:.75rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;border-radius:999px;padding:6px 14px}
+  .plan h3{font-size:1.25rem}
+  .plan .who{color:var(--muted);font-size:.95rem;margin-top:6px}
+  .price{margin:22px 0 4px;font-family:"Sora",sans-serif}
+  .price .amount{font-size:2.9rem;font-weight:800;letter-spacing:-.03em}
+  .price .per{color:var(--muted);font-weight:700;font-size:.95rem}
+  .plan .once{color:var(--green);font-weight:800;font-size:.92rem;margin-bottom:20px}
+  .plan ul{list-style:none;margin:0 0 28px;padding:0;display:grid;gap:11px;color:var(--ink-2);font-size:.97rem}
+  .plan ul li{display:flex;gap:10px;align-items:flex-start}
+  .plan ul svg{color:var(--green);flex:none;margin-top:3px}
+  .plan .btn{margin-top:auto;width:100%}
+  .plan .fineprint{margin-top:12px;text-align:center;font-size:.85rem;color:var(--muted)}
+  .compare{max-width:880px;margin:44px auto 0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .compare table{width:100%;border-collapse:collapse;font-size:.95rem}
+  .compare th,.compare td{padding:14px 18px;text-align:left;border-bottom:1px solid var(--line)}
+  .compare tr:last-child th,.compare tr:last-child td{border-bottom:none}
+  .compare thead th{background:var(--surface-2);font-family:"Sora",sans-serif}
+  .compare td{text-align:center;color:var(--ink-2);font-weight:600}
+  .compare th[scope="row"]{font-weight:600;color:var(--ink-2)}
+
+  .disclosure{background:var(--amber-soft);border:1px solid color-mix(in srgb,var(--amber) 35%,transparent);border-radius:var(--radius);padding:26px 28px;display:flex;gap:16px;max-width:880px;margin:44px auto 0}
+  .disclosure svg{color:var(--amber);flex:none;margin-top:2px}
+  .disclosure h3{font-size:1.02rem;margin-bottom:6px}
+  .disclosure p{color:var(--ink-2);font-size:.96rem}
+
+  .faq{max-width:820px;margin:0 auto;display:grid;gap:12px}
+  details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:6px 22px}
+  summary{cursor:pointer;font-weight:800;padding:14px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;list-style:none}
+  summary::-webkit-details-marker{display:none}
+  summary::after{content:"+";font-size:1.4rem;font-weight:600;color:var(--accent);flex:none}
+  details[open] summary::after{content:"–"}
+  details p{color:var(--muted);padding:0 0 18px;font-size:.97rem}
+
+  /* Legal views */
+  .legal{max-width:820px;margin:0 auto;padding-top:56px;padding-bottom:72px}
+  .legal h1{font-size:clamp(1.8rem,4vw,2.5rem);font-weight:800}
+  .legal .updated{color:var(--muted);margin:12px 0 36px;font-weight:600}
+  .legal h2{font-size:1.2rem;margin:34px 0 10px}
+  .legal p,.legal li{color:var(--ink-2)}
+  .legal p{margin-bottom:12px}
+  .legal ul{margin:0 0 12px;padding-left:1.3rem;display:grid;gap:6px}
+  .legal .back{display:inline-flex;align-items:center;gap:8px;font-weight:800;text-decoration:none;min-height:44px;margin-bottom:18px}
+
+  footer{background:var(--hero-a);color:#d6dbf5;padding:56px 0 40px;margin-top:0}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:36px}
+  footer .brand{color:#fff}
+  footer .brand small{color:#a5b4fc}
+  footer p{color:#aab3d6;font-size:.94rem;max-width:22rem;margin-top:14px}
+  footer h3{color:#fff;font-size:.95rem;margin-bottom:14px}
+  footer ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+  footer ul a{color:#c7d2fe;text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:40px;padding:4px 0}
+  footer ul a:hover{color:#fff;text-decoration:underline}
+  .foot-base{border-top:1px solid rgba(165,180,252,.25);margin-top:40px;padding-top:22px;font-size:.86rem;color:#8b96c4;display:flex;gap:16px;flex-wrap:wrap;justify-content:space-between}
+
+  [data-view]{display:none}
+  [data-view].active{display:block}
+
+  @media (max-width:880px){
+    .hero-grid{grid-template-columns:1fr;gap:44px;padding-top:48px;padding-bottom:60px}
+    .brand small{display:none}
+    .nav{gap:8px}
+    .nav .btn{padding:10px 16px}
+    .nav-links a{padding:8px 10px;font-size:.92rem}
+    section[id]{scroll-margin-top:132px}
+    .grid3,.steps{grid-template-columns:1fr}
+    .sample-grid,.plans{grid-template-columns:1fr}
+    .foot-grid{grid-template-columns:1fr}
+    section{padding:52px 0}
+    .nav-links{order:3;width:100%;margin-left:0}
+    .nav .btn{margin-left:auto}
+    .compare th,.compare td{padding:12px 12px;font-size:.9rem}
+    .plan{padding:28px 24px}
+    .disclosure{flex-direction:column;gap:10px}
+  }
+</style>
+<meta name="waffo-verify" content="7dc1021b318e074b9c099aab62f5f28d"></head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home" aria-label="FrameScript home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor" stroke="none"/></svg>
+      </span>
+      <span>FrameScript<small>Digital packs for small business</small></span>
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#inside">What&rsquo;s inside</a>
+      <a href="#sample">Sample</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-primary" href="#pricing">View pricing</a>
+  </div>
+</header>
+
+<!-- ===================== HOME ===================== -->
+<main data-view="home" class="active">
+
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Digital download &middot; One-time payment</span>
+        <h1>Short-Form Video Prompt &amp; Script Pack for <span class="hl">Small Businesses</span></h1>
+        <p class="lede">Stop staring at a blank screen before you post. Get ready-to-film prompts, word-for-word scripts, hooks and a 30-day posting plan — written for local shops, services and solo sellers who film on a phone.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#pricing">See the two packs</a>
+          <a class="btn btn-ghost" href="#sample">Read a sample script</a>
+        </div>
+        <div class="hero-facts">
+          <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Pay once, keep forever</span>
+          <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Download right after checkout</span>
+          <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>No subscription, no auto-renewal</span>
+        </div>
+      </div>
+
+      <div class="pack" aria-label="Preview of a script page from the pack">
+        <div class="sheet-back2" aria-hidden="true"></div>
+        <div class="sheet-back" aria-hidden="true"></div>
+        <div class="sheet">
+          <span class="sheet-tag">Script #047 &middot; Local services</span>
+          <h3>&ldquo;Three things I check before I quote a job&rdquo;</h3>
+          <p class="sub">30–40 seconds &middot; Film at your workplace &middot; No editing skills needed</p>
+          <div class="script-lines">
+            <div><time>0:00</time><p><strong>Hook:</strong> &ldquo;Before I give anyone a price, I check these three things first.&rdquo;</p></div>
+            <div><time>0:06</time><p>Show each check on camera. One sentence per check — keep it plain and specific.</p></div>
+            <div><time>0:28</time><p><strong>Close:</strong> &ldquo;That&rsquo;s how the quote stays honest. Questions? Leave them below.&rdquo;</p></div>
+          </div>
+          <div class="sheet-foot">
+            <span class="chip">PDF</span><span class="chip">Spreadsheet</span><span class="chip">Plain text</span><span class="chip">English</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section id="inside">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">What&rsquo;s inside</p>
+        <h2>Everything you need to plan, film and post — in one download</h2>
+        <p>The pack is a set of files you download and keep. No course to log into, no community to join, no monthly fee. Open a file, pick a script, film it on your phone.</p>
+      </div>
+      <div class="grid3">
+        <article class="card">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 013 3L7 19l-4 1 1-4z"/></svg></div>
+          <span class="count">300</span>
+          <h3>Video prompts</h3>
+          <p>Fill-in-the-blank prompts for product demos, before-and-afters, FAQs, behind-the-scenes and customer stories. Each one says what to show, what to say and how long it should run.</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h6"/></svg></div>
+          <span class="count">120</span>
+          <h3>Word-for-word scripts</h3>
+          <p>Complete 15–60 second scripts with timestamps: hook, main points, and a calm call to action. Swap in your trade, your town and your offer.</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L4.5 12.5H11L9.5 22 19 10h-6.5z"/></svg></div>
+          <span class="count">200+</span>
+          <h3>Hooks &amp; opening lines</h3>
+          <p>First-three-seconds openers grouped by goal: get saves, get comments, answer objections, or announce an offer — without clickbait you can&rsquo;t back up.</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
+          <span class="count">30-day</span>
+          <h3>Posting calendar</h3>
+          <p>A day-by-day plan that mixes educational, proof and offer videos so your feed never turns into one long advert. Includes rest days.</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div>
+          <span class="count">150</span>
+          <h3>Captions &amp; calls to action</h3>
+          <p>Caption templates with space for your details, plus polite CTAs for bookings, enquiries and in-store visits — no pushy sales talk.</p>
+        </article>
+        <article class="card">
+          <div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 19a2 2 0 01-2 2H3a2 2 0 01-2-2V8a2 2 0 012-2h4l2-3h6l2 3h4a2 2 0 012 2z"/><circle cx="12" cy="13" r="4"/></svg></div>
+          <span class="count">6</span>
+          <h3>Industry mini-packs</h3>
+          <p>Extra prompts and scripts tailored for restaurants &amp; cafés, salons &amp; beauty, fitness, retail shops, home services, and online sellers. Included in the Complete pack.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="sample">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">Sample from the pack</p>
+        <h2>See exactly what a page looks like before you buy</h2>
+        <p>Every script follows the same simple structure, so you can film without memorising a performance.</p>
+      </div>
+      <div class="sample-grid">
+        <article class="sample">
+          <span class="tag">Script example &middot; Retail</span>
+          <h3>&ldquo;The question every customer asks us&rdquo;</h3>
+          <ol>
+            <li><strong>0:00 Hook —</strong> &ldquo;People ask us this every single day, so here&rsquo;s the honest answer.&rdquo;</li>
+            <li><strong>0:05 Answer —</strong> Give the short answer first, then the one detail most people miss.</li>
+            <li><strong>0:25 Proof —</strong> Show the product or result on camera while you talk.</li>
+            <li><strong>0:38 Close —</strong> &ldquo;Still not sure? Come in and we&rsquo;ll show you in person.&rdquo;</li>
+          </ol>
+          <p class="note">Includes caption text, on-screen text suggestions and a shot list.</p>
+        </article>
+        <article class="sample">
+          <span class="tag">Prompt example &middot; Any trade</span>
+          <h3>&ldquo;One mistake, one fix&rdquo;</h3>
+          <blockquote>Film yourself fixing a common mistake in your trade. Open with: &ldquo;If your [thing] keeps [problem], check this before you pay anyone.&rdquo; Show the check, show the fix, end with when to call a professional instead.</blockquote>
+          <p class="note">Prompts include fill-in blanks, filming notes and a &ldquo;don&rsquo;t say this&rdquo; line to keep claims honest.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="delivery">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">How delivery works</p>
+        <h2>Pay once, download the files, keep them</h2>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <div class="num">1</div>
+          <h3>Choose your pack</h3>
+          <p>Pick Starter or Complete below. Both are a single one-time payment in US dollars — there is no subscription and nothing renews.</p>
+        </article>
+        <article class="step">
+          <div class="num">2</div>
+          <h3>Check out securely</h3>
+          <p>Payment is handled by our checkout provider. We never see or store your card details on this website.</p>
+        </article>
+        <article class="step">
+          <div class="num">3</div>
+          <h3>Download instantly</h3>
+          <p>As soon as payment is confirmed, you get a download link on screen and by email. The pack arrives as a ZIP containing PDF, spreadsheet and plain-text files.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="pricing">
+    <div class="wrap">
+      <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <p class="kicker">Pricing</p>
+        <h2>Two packs. One payment. No subscription.</h2>
+        <p>Prices are in US dollars (USD). This is a one-time purchase of digital files — you will not be charged again, and there is nothing to cancel.</p>
+      </div>
+
+      <div class="plans">
+        <article class="plan">
+          <h3>Starter</h3>
+          <p class="who">For owners posting their first videos.</p>
+          <p class="price"><span class="amount">$19</span> <span class="per">USD, one-time</span></p>
+          <p class="once">One-time payment &middot; No auto-renewal</p>
+          <ul>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>120 video prompts</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>40 word-for-word scripts</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>100 hooks &amp; opening lines</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>30-day posting calendar</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>PDF + spreadsheet + plain text</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Licensed for one business</li>
+          </ul>
+          <button class="btn" type="button" disabled aria-disabled="true">Checkout coming soon</button>
+          <p class="fineprint">Instant download after payment &middot; 14-day refund policy</p>
+        </article>
+
+        <article class="plan featured">
+          <span class="badge">Most complete</span>
+          <h3>Complete</h3>
+          <p class="who">The full library, plus industry packs and extras.</p>
+          <p class="price"><span class="amount">$39</span> <span class="per">USD, one-time</span></p>
+          <p class="once">One-time payment &middot; No auto-renewal</p>
+          <ul>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Everything in Starter</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>300 prompts &amp; 120 scripts in total</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>200+ hooks &amp; 150 caption templates</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>6 industry mini-packs</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Shot lists &amp; filming checklists</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Repurposing guide: one video, five posts</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Licensed for one business</li>
+          </ul>
+          <button class="btn" type="button" disabled aria-disabled="true">Checkout coming soon</button>
+          <p class="fineprint">Instant download after payment &middot; 14-day refund policy</p>
+        </article>
+      </div>
+
+      <div class="compare" role="region" aria-label="Compare Starter and Complete">
+        <table>
+          <thead>
+            <tr><th scope="col">Compare</th><th scope="col" style="text-align:center">Starter · $19</th><th scope="col" style="text-align:center">Complete · $39</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Video prompts</th><td>120</td><td>300</td></tr>
+            <tr><th scope="row">Word-for-word scripts</th><td>40</td><td>120</td></tr>
+            <tr><th scope="row">Hooks &amp; opening lines</th><td>100</td><td>200+</td></tr>
+            <tr><th scope="row">30-day posting calendar</th><td>Included</td><td>Included</td></tr>
+            <tr><th scope="row">Industry mini-packs</th><td>—</td><td>6 packs</td></tr>
+            <tr><th scope="row">Caption templates</th><td>—</td><td>150</td></tr>
+            <tr><th scope="row">Payment</th><td colspan="2">One-time &middot; No subscription &middot; No auto-renewal</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="disclosure">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+        <div>
+          <h3>Please read before you buy</h3>
+          <p>Parts of this pack were drafted with AI assistance and then edited and organised by a human. The prompts and scripts are templates and examples for you to adapt to your own business. They are provided for general information only and do not guarantee views, followers, customers or income. Your results depend on your market, your offer and how consistently you post. Always check that anything you publish is accurate and complies with the rules of the platform you post on.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head" style="margin-left:auto;margin-right:auto;text-align:center">
+        <p class="kicker">FAQ</p>
+        <h2>Questions, answered plainly</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>What exactly do I receive?</summary>
+          <p>A ZIP file containing the pack in three formats: PDF (for reading and printing), a spreadsheet (for planning and ticking off posts), and plain-text files (for copy-and-paste into your notes or teleprompter app). It is a digital download — nothing is shipped by post.</p>
+        </details>
+        <details>
+          <summary>How do I get the files after paying?</summary>
+          <p>Immediately after your payment is confirmed, a download link appears on screen and is also sent to the email address you use at checkout. If the email does not arrive within a few minutes, check your spam folder, then contact us and we will resend it.</p>
+        </details>
+        <details>
+          <summary>Is this a subscription?</summary>
+          <p>No. Starter ($19) and Complete ($39) are each a single one-time payment. There is no membership, no auto-renewal and nothing to cancel. The files are yours to keep.</p>
+        </details>
+        <details>
+          <summary>Do I need any special software or AI tools?</summary>
+          <p>No. The scripts are written to be filmed on a phone and edited in any free editor, or posted as-is. The prompts also work as starting points in AI tools if you use them, but no AI subscription is required.</p>
+        </details>
+        <details>
+          <summary>Can I use this for my clients or resell it?</summary>
+          <p>Each purchase is licensed for one business — your own. You may adapt the scripts and publish the resulting videos anywhere. You may not resell, share, upload or redistribute the pack files themselves, or use one purchase to supply multiple separate businesses. See the Terms of Service for the full licence.</p>
+        </details>
+        <details>
+          <summary>Will this guarantee me views or sales?</summary>
+          <p>No, and you should be careful with anyone who promises that. This pack saves you planning time and gives you proven structures to follow. It cannot guarantee traffic, followers or income.</p>
+        </details>
+        <details>
+          <summary>What if it is not right for me?</summary>
+          <p>Email us within 14 days of purchase and we will refund you to your original payment method. See the Refund Policy for details.</p>
+        </details>
+        <details>
+          <summary>What language is the pack in?</summary>
+          <p>The pack is written in English. The structures translate well, but the scripts themselves are English text.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ===================== TERMS ===================== -->
+<main data-view="terms">
+  <div class="wrap legal">
+    <a class="back" href="#home">&larr; Back to the product</a>
+    <h1>Terms of Service</h1>
+    <p class="updated">Last updated: December 27, 2026</p>
+
+    <p>These Terms of Service (&ldquo;Terms&rdquo;) govern your purchase and use of the Short-Form Video Prompt &amp; Script Pack for Small Businesses (the &ldquo;Pack&rdquo;), sold by FrameScript (&ldquo;we&rdquo;, &ldquo;us&rdquo;). By purchasing or downloading the Pack, you agree to these Terms. If you do not agree, please do not purchase the Pack.</p>
+
+    <h2>1. The product</h2>
+    <p>The Pack is a digital product consisting of downloadable files (PDF, spreadsheet and plain-text formats) containing video prompts, scripts, hooks, caption templates and planning material for short-form video. It is offered in two editions: Starter ($19 USD) and Complete ($39 USD). The contents of each edition are listed on the pricing section of this website.</p>
+
+    <h2>2. One-time payment, no subscription</h2>
+    <p>Each edition is sold for a single one-time payment in US dollars. There is no subscription, membership or auto-renewal, and you will not be charged again unless you make a separate purchase. Prices may change for future buyers; a price change does not affect a purchase you have already made.</p>
+
+    <h2>3. Digital delivery</h2>
+    <p>The Pack is delivered digitally. After your payment is confirmed by our checkout provider, you will be given a download link on screen and by email to the address you provide at checkout. No physical goods are shipped. Please download and back up your files promptly; if your link expires or you lose the files, contact us with your order email and we will resend access.</p>
+
+    <h2>4. Licence</h2>
+    <p>When you buy the Pack, we grant you a non-exclusive, non-transferable licence to use it for <strong>one business</strong> that you own or operate. Under this licence you may:</p>
+    <ul>
+      <li>read, print and store the files for your own business use;</li>
+      <li>adapt the prompts and scripts and publish the resulting videos and posts on any platform, including for commercial purposes for that one business.</li>
+    </ul>
+    <p>You may not:</p>
+    <ul>
+      <li>resell, sublicense, share, upload, publish or redistribute the Pack files, in whole or in part, whether free or for payment;</li>
+      <li>use one purchase to supply content for multiple separate businesses or for clients as a service;</li>
+      <li>claim the Pack&rsquo;s templates themselves as your own product.</li>
+    </ul>
+    <p>If you need a licence covering more than one business, contact us before purchasing.</p>
+
+    <h2>5. AI-assisted content and no guarantee of results</h2>
+    <p>Parts of the Pack were drafted with AI assistance and then edited and organised by a human. The material is provided as templates and general information only. It does not guarantee views, followers, engagement, customers, sales or income, and it is not professional, legal, financial or marketing advice for your specific situation. You are responsible for checking that anything you publish is accurate, lawful and compliant with the rules of the platform you post on.</p>
+
+    <h2>6. Refunds</h2>
+    <p>Our Refund Policy forms part of these Terms. In summary: if the Pack is not right for you, email us within 14 days of purchase and we will refund you to your original payment method. When a refund is issued, your licence to use the Pack ends and you must delete your copies of the files.</p>
+
+    <h2>7. Acceptable use</h2>
+    <p>You agree not to use the Pack to create content that is unlawful, deceptive, or that infringes the rights of others. We may revoke the licence of a buyer who redistributes the Pack or uses it in breach of these Terms.</p>
+
+    <h2>8. Availability and changes</h2>
+    <p>We may update the Pack&rsquo;s contents over time to correct errors or improve quality. Updates to an edition you have purchased will be made available to you at no extra charge where reasonably possible. We may also update these Terms; the version published on this page at the time of your purchase applies to that purchase.</p>
+
+    <h2>9. Limitation of liability</h2>
+    <p>To the fullest extent permitted by law, our total liability arising from your purchase is limited to the amount you paid for the Pack. Nothing in these Terms limits liability that cannot be limited by law, or affects your statutory consumer rights.</p>
+
+    <h2>10. Contact</h2>
+    <p>Questions about these Terms: email <a href="mailto:chaol4153@gmail.com">chaol4153@gmail.com</a>.</p>
+  </div>
+</main>
+
+<!-- ===================== PRIVACY ===================== -->
+<main data-view="privacy">
+  <div class="wrap legal">
+    <a class="back" href="#home">&larr; Back to the product</a>
+    <h1>Privacy Policy</h1>
+    <p class="updated">Last updated: December 27, 2026</p>
+
+    <p>This Privacy Policy explains what personal information FrameScript (&ldquo;we&rdquo;, &ldquo;us&rdquo;) collects when you visit this website or buy the Short-Form Video Prompt &amp; Script Pack for Small Businesses, and how we use it. We keep this simple: we collect as little as possible.</p>
+
+    <h2>1. What this website collects</h2>
+    <p>This website has no accounts, no sign-up forms and no comment sections. Browsing these pages does not require you to give us any personal information. We do not run advertising trackers on this site.</p>
+
+    <h2>2. What we receive when you buy</h2>
+    <p>Payments are processed by our third-party checkout provider. When you check out, the provider collects the information needed to take payment (such as your name, email address and payment details) under its own privacy policy. We never see or store your full card number. We receive from the provider only what we need to fulfil your order: your name, email address, the product purchased, the amount paid and the order reference.</p>
+
+    <h2>3. How we use your information</h2>
+    <ul>
+      <li>to deliver your download link and order confirmation;</li>
+      <li>to resend access if you lose your files;</li>
+      <li>to answer support questions you send us;</li>
+      <li>to process refunds and keep the accounting records the law requires;</li>
+      <li>to prevent fraud and abuse, such as unauthorised redistribution of the Pack.</li>
+    </ul>
+    <p>We do not sell your personal information. We do not add buyers to a marketing mailing list unless you separately ask us to.</p>
+
+    <h2>4. Email</h2>
+    <p>If you email us for support, we keep your message and email address for as long as needed to resolve your question and for our records. Transactional emails (order confirmation, download link, refund notice) are sent because they are necessary to complete your purchase.</p>
+
+    <h2>5. Cookies</h2>
+    <p>This website does not set advertising or analytics cookies. Our checkout provider may set cookies on its own checkout pages that are necessary to process payment securely; those are governed by the provider&rsquo;s privacy policy.</p>
+
+    <h2>6. Sharing</h2>
+    <p>We share personal information only with the service providers needed to run the store — principally our checkout/payment provider and our email provider — and where required by law. We do not share your information with advertisers or data brokers.</p>
+
+    <h2>7. Retention</h2>
+    <p>Order records are kept for as long as required for tax and accounting purposes. Support emails are kept only as long as reasonably needed. You may ask us to delete your information sooner where the law allows (see Section 8).</p>
+
+    <h2>8. Your rights</h2>
+    <p>Depending on where you live, you may have the right to access, correct, export or delete your personal information, and to object to certain uses of it. To exercise any of these rights, email <a href="mailto:chaol4153@gmail.com">chaol4153@gmail.com</a> from the address you used at checkout and we will respond within a reasonable time.</p>
+
+    <h2>9. Children</h2>
+    <p>The Pack is intended for business owners and is not directed at children. We do not knowingly collect personal information from children.</p>
+
+    <h2>10. Changes to this policy</h2>
+    <p>If we change this policy, we will publish the updated version on this page and revise the date at the top. Material changes will not apply retroactively to orders already placed.</p>
+
+    <h2>11. Contact</h2>
+    <p>Privacy questions: email <a href="mailto:chaol4153@gmail.com">chaol4153@gmail.com</a>.</p>
+  </div>
+</main>
+
+<!-- ===================== REFUND ===================== -->
+<main data-view="refund-policy">
+  <div class="wrap legal">
+    <a class="back" href="#home">&larr; Back to the product</a>
+    <h1>Refund Policy</h1>
+    <p class="updated">Last updated: December 27, 2026</p>
+
+    <h2>14-day refund</h2>
+    <p>If the Short-Form Video Prompt &amp; Script Pack is not right for you, email <a href="mailto:chaol4153@gmail.com">chaol4153@gmail.com</a> within <strong>14 days of your purchase</strong> and we will refund the full amount you paid to your original payment method. You do not need to give a reason, though telling us what did not work helps us improve the Pack.</p>
+
+    <h2>How to request a refund</h2>
+    <ul>
+      <li>Email us from the address you used at checkout, or include your order reference.</li>
+      <li>We will confirm your order and process the refund through our checkout provider.</li>
+      <li>Refunds are returned to the original payment method. How long the money takes to appear depends on your bank or card issuer.</li>
+    </ul>
+
+    <h2>After a refund</h2>
+    <p>Once a refund is issued, your licence to use the Pack ends. Please delete your copies of the files and stop using the material in new content. Videos you already published before the refund do not need to be taken down.</p>
+
+    <h2>Faulty or inaccessible files</h2>
+    <p>If your download link does not work or a file is corrupted, contact us first — we will resend access or a corrected file. If we cannot fix the problem, you may choose a full refund regardless of the 14-day window.</p>
+
+    <h2>Abuse</h2>
+    <p>We may decline refund requests that show a pattern of abuse, such as repeatedly buying, downloading and refunding the same product. This does not affect your statutory consumer rights.</p>
+
+    <h2>Contact</h2>
+    <p>Refund requests and questions: <a href="mailto:chaol4153@gmail.com">chaol4153@gmail.com</a>.</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="#home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor" stroke="none"/></svg>
+          </span>
+          <span>FrameScript<small>Digital packs for small business</small></span>
+        </a>
+        <p>Ready-to-film prompts and scripts for owners who would rather run their business than brainstorm content.</p>
+      </div>
+      <nav aria-label="Product">
+        <h3>Product</h3>
+        <ul>
+          <li><a href="#inside">What&rsquo;s inside</a></li>
+          <li><a href="#sample">Sample script</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Legal and support">
+        <h3>Legal &amp; support</h3>
+        <ul>
+          <li><a href="#terms">Terms of Service</a></li>
+          <li><a href="#privacy">Privacy Policy</a></li>
+          <li><a href="#refund-policy">Refund Policy</a></li>
+          <li><a href="mailto:chaol4153@gmail.com">chaol4153@gmail.com</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="foot-base">
+      <span>&copy; <span id="year">2026</span> FrameScript. All rights reserved.</span>
+      <span>Digital download &middot; One-time payment &middot; No subscription</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var views = ["home", "terms", "privacy", "refund-policy"];
+  var anchors = ["inside", "sample", "delivery", "pricing", "faq"];
+
+  function show(view) {
+    views.forEach(function (v) {
+      var el = document.querySelector('[data-view="' + v + '"]');
+      if (el) el.classList.toggle("active", v === view);
+    });
+  }
+
+  function route() {
+    var hash = (location.hash || "#home").replace("#", "");
+    if (views.indexOf(hash) !== -1 && hash !== "home") {
+      show(hash);
+      window.scrollTo(0, 0);
+      document.title = {
+        "terms": "Terms of Service — FrameScript",
+        "privacy": "Privacy Policy — FrameScript",
+        "refund-policy": "Refund Policy — FrameScript"
+      }[hash];
+    } else {
+      show("home");
+      document.title = "FrameScript — Short-Form Video Prompt & Script Pack for Small Businesses";
+      if (anchors.indexOf(hash) !== -1) {
+        var target = document.getElementById(hash);
+        if (target) {
+          requestAnimationFrame(function () { target.scrollIntoView(); });
+        }
+      } else if (hash === "home" || hash === "") {
+        window.scrollTo(0, 0);
+      }
+    }
+  }
+
+  window.addEventListener("hashchange", route);
+  route();
+
+  var yearEl = document.getElementById("year");
+  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+})();
+</script>
+</body>
+</html>
