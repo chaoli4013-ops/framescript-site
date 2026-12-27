@@ -1,15 +1,15 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="description" content="Short-Form Video Prompt & Script Pack for Small Businesses — ready-to-use prompts, scripts, hooks and posting plans. One-time purchase, instant digital download." />
+<meta name="description" id="meta-desc" content="小商家短视频提示词与脚本包——现成的提示词、脚本、钩子和发布计划。一次性购买，付款后立即下载。" />
 <link rel="icon" href="data:," />
-<title>FrameScript — Short-Form Video Prompt &amp; Script Pack for Small Businesses</title>
+<title>FrameScript — 小商家短视频提示词与脚本包</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;700;900&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
 <style>
   :root{
     --bg:#f4f6f8; --surface:#ffffff; --surface-2:#eef1f5; --ink:#101828; --ink-2:#344054;
@@ -29,8 +29,8 @@
   *{box-sizing:border-box}
   @media (prefers-reduced-motion: reduce){ *{transition:none!important} }
   section[id]{scroll-margin-top:96px}
-  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
-  h1,h2,h3{font-family:"Sora","Manrope",sans-serif;line-height:1.15;margin:0;letter-spacing:-.02em}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Manrope","Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))}
+  h1,h2,h3{font-family:"Sora","Noto Sans SC","Manrope",sans-serif;line-height:1.15;margin:0;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--accent)}
   .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
@@ -42,7 +42,7 @@
   .nav{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding-top:12px;padding-bottom:12px}
   .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:"Sora",sans-serif;font-weight:800;font-size:1.15rem;min-height:44px}
   .brand-mark{width:36px;height:36px;border-radius:10px;background:linear-gradient(135deg,var(--hero-b),#7c3aed);display:grid;place-items:center;color:#fff;flex:none}
-  .brand small{display:block;font-family:"Manrope",sans-serif;font-weight:600;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+  .brand small{display:block;font-family:"Manrope","Noto Sans SC",sans-serif;font-weight:600;font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
   .nav-links{display:flex;gap:4px;flex-wrap:wrap;margin-left:auto}
   .nav-links a{color:var(--ink-2);text-decoration:none;font-weight:600;font-size:.95rem;padding:10px 12px;border-radius:10px;display:inline-flex;align-items:center;min-height:44px}
   .nav-links a:hover{background:var(--surface-2);color:var(--ink)}
@@ -52,6 +52,15 @@
   .btn-ghost{background:transparent;color:var(--ink);border-color:var(--line)}
   .btn-ghost:hover{background:var(--surface-2)}
   .btn[disabled]{background:var(--surface-2);color:var(--muted);border-color:var(--line);cursor:not-allowed;transform:none}
+
+
+  /* Language toggle */
+  .lang-toggle{display:inline-flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--surface);flex:none}
+  .lang-toggle button{border:0;background:transparent;color:var(--muted);font:inherit;font-weight:800;font-size:.9rem;padding:8px 16px;border-radius:999px;cursor:pointer;min-height:40px}
+  .lang-toggle button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink)}
+  html[lang="zh-CN"] h1,html[lang="zh-CN"] h2,html[lang="zh-CN"] h3{letter-spacing:0}
+  html[lang="zh-CN"] .eyebrow,html[lang="zh-CN"] .kicker,html[lang="zh-CN"] .sheet-tag,html[lang="zh-CN"] .sample .tag,html[lang="zh-CN"] .plan .badge,html[lang="zh-CN"] .brand small{letter-spacing:.04em;text-transform:none}
+  html[lang="zh-CN"] body{line-height:1.75}
 
   /* Hero */
   .hero{background:linear-gradient(150deg,var(--hero-a),var(--hero-b) 70%,#4c1d95);color:var(--hero-ink);overflow:hidden}
@@ -207,6 +216,10 @@
       <a href="#pricing">Pricing</a>
       <a href="#faq">FAQ</a>
     </nav>
+    <div class="lang-toggle" role="group" aria-label="Language / 语言" data-no-i18n>
+      <button type="button" id="lang-zh" aria-pressed="true">中文</button>
+      <button type="button" id="lang-en" aria-pressed="false">EN</button>
+    </div>
     <a class="btn btn-primary" href="#pricing">View pricing</a>
   </div>
 </header>
@@ -218,7 +231,7 @@
     <div class="wrap hero-grid">
       <div>
         <span class="eyebrow">Digital download &middot; One-time payment</span>
-        <h1>Short-Form Video Prompt &amp; Script Pack for <span class="hl">Small Businesses</span></h1>
+        <h1 id="i18n-h1">Short-Form Video Prompt &amp; Script Pack for <span class="hl">Small Businesses</span></h1>
         <p class="lede">Stop staring at a blank screen before you post. Get ready-to-film prompts, word-for-word scripts, hooks and a 30-day posting plan — written for local shops, services and solo sellers who film on a phone.</p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="#pricing">See the two packs</a>
@@ -376,7 +389,7 @@
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>PDF + spreadsheet + plain text</li>
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Licensed for one business</li>
           </ul>
-          <button class="btn" type="button" disabled aria-disabled="true">Checkout coming soon</button>
+          <a class="btn btn-primary" href="https://pancake.waffo.ai/store/framescript-tn2ly9wd/product/PROD_6xwl1nKC0LU3aSIFTTMsit?type=onetime&currency=USD" target="_blank" rel="noopener">Buy now</a>
           <p class="fineprint">Instant download after payment &middot; 14-day refund policy</p>
         </article>
 
@@ -395,7 +408,7 @@
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Repurposing guide: one video, five posts</li>
             <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>Licensed for one business</li>
           </ul>
-          <button class="btn" type="button" disabled aria-disabled="true">Checkout coming soon</button>
+          <a class="btn btn-primary" href="https://pancake.waffo.ai/store/framescript-tn2ly9wd/product/PROD_5iv7XYiKoEhpourosFDG9i?type=onetime&currency=USD" target="_blank" rel="noopener">Buy now</a>
           <p class="fineprint">Instant download after payment &middot; 14-day refund policy</p>
         </article>
       </div>
@@ -490,7 +503,7 @@
     <p>The Pack is delivered digitally. After your payment is confirmed by our checkout provider, you will be given a download link on screen and by email to the address you provide at checkout. No physical goods are shipped. Please download and back up your files promptly; if your link expires or you lose the files, contact us with your order email and we will resend access.</p>
 
     <h2>4. Licence</h2>
-    <p>When you buy the Pack, we grant you a non-exclusive, non-transferable licence to use it for <strong>one business</strong> that you own or operate. Under this licence you may:</p>
+    <p id="i18n-licence-intro">When you buy the Pack, we grant you a non-exclusive, non-transferable licence to use it for <strong>one business</strong> that you own or operate. Under this licence you may:</p>
     <ul>
       <li>read, print and store the files for your own business use;</li>
       <li>adapt the prompts and scripts and publish the resulting videos and posts on any platform, including for commercial purposes for that one business.</li>
@@ -519,7 +532,7 @@
     <p>To the fullest extent permitted by law, our total liability arising from your purchase is limited to the amount you paid for the Pack. Nothing in these Terms limits liability that cannot be limited by law, or affects your statutory consumer rights.</p>
 
     <h2>10. Contact</h2>
-    <p>Questions about these Terms: email <a href="mailto:chaol4153@gmail.com">chaol4153@gmail.com</a>.</p>
+    <p id="i18n-terms-contact">Questions about these Terms: email <a href="mailto:chaol4153@gmail.com">chaol4153@gmail.com</a>.</p>
   </div>
 </main>
 
@@ -561,7 +574,7 @@
     <p>Order records are kept for as long as required for tax and accounting purposes. Support emails are kept only as long as reasonably needed. You may ask us to delete your information sooner where the law allows (see Section 8).</p>
 
     <h2>8. Your rights</h2>
-    <p>Depending on where you live, you may have the right to access, correct, export or delete your personal information, and to object to certain uses of it. To exercise any of these rights, email <a href="mailto:chaol4153@gmail.com">chaol4153@gmail.com</a> from the address you used at checkout and we will respond within a reasonable time.</p>
+    <p id="i18n-privacy-rights">Depending on where you live, you may have the right to access, correct, export or delete your personal information, and to object to certain uses of it. To exercise any of these rights, email <a href="mailto:chaol4153@gmail.com">chaol4153@gmail.com</a> from the address you used at checkout and we will respond within a reasonable time.</p>
 
     <h2>9. Children</h2>
     <p>The Pack is intended for business owners and is not directed at children. We do not knowingly collect personal information from children.</p>
@@ -570,7 +583,7 @@
     <p>If we change this policy, we will publish the updated version on this page and revise the date at the top. Material changes will not apply retroactively to orders already placed.</p>
 
     <h2>11. Contact</h2>
-    <p>Privacy questions: email <a href="mailto:chaol4153@gmail.com">chaol4153@gmail.com</a>.</p>
+    <p id="i18n-privacy-contact">Privacy questions: email <a href="mailto:chaol4153@gmail.com">chaol4153@gmail.com</a>.</p>
   </div>
 </main>
 
@@ -582,7 +595,7 @@
     <p class="updated">Last updated: December 27, 2026</p>
 
     <h2>14-day refund</h2>
-    <p>If the Short-Form Video Prompt &amp; Script Pack is not right for you, email <a href="mailto:chaol4153@gmail.com">chaol4153@gmail.com</a> within <strong>14 days of your purchase</strong> and we will refund the full amount you paid to your original payment method. You do not need to give a reason, though telling us what did not work helps us improve the Pack.</p>
+    <p id="i18n-refund-intro">If the Short-Form Video Prompt &amp; Script Pack is not right for you, email <a href="mailto:chaol4153@gmail.com">chaol4153@gmail.com</a> within <strong>14 days of your purchase</strong> and we will refund the full amount you paid to your original payment method. You do not need to give a reason, though telling us what did not work helps us improve the Pack.</p>
 
     <h2>How to request a refund</h2>
     <ul>
@@ -601,7 +614,7 @@
     <p>We may decline refund requests that show a pattern of abuse, such as repeatedly buying, downloading and refunding the same product. This does not affect your statutory consumer rights.</p>
 
     <h2>Contact</h2>
-    <p>Refund requests and questions: <a href="mailto:chaol4153@gmail.com">chaol4153@gmail.com</a>.</p>
+    <p id="i18n-refund-contact">Refund requests and questions: <a href="mailto:chaol4153@gmail.com">chaol4153@gmail.com</a>.</p>
   </div>
 </main>
 
@@ -637,7 +650,7 @@
       </nav>
     </div>
     <div class="foot-base">
-      <span>&copy; <span id="year">2026</span> FrameScript. All rights reserved.</span>
+      <span id="i18n-copyright">&copy; <span id="year">2026</span> FrameScript. All rights reserved.</span>
       <span>Digital download &middot; One-time payment &middot; No subscription</span>
     </div>
   </div>
@@ -645,8 +658,78 @@
 
 <script>
 (function () {
+  var ZH = {"Digital packs for small business": "给小商家的数字资料包", "What’s inside": "包含内容", "Sample": "样例", "Pricing": "价格", "FAQ": "常见问题", "View pricing": "查看价格", "Digital download · One-time payment": "数字下载 · 一次性付款", "Stop staring at a blank screen before you post. Get ready-to-film prompts, word-for-word scripts, hooks and a 30-day posting plan — written for local shops, services and solo sellers who film on a phone.": "发视频前不用再对着空白屏幕发愁。现成的拍摄提示词、逐字脚本、开头钩子和 30 天发布计划，专为用手机拍摄的本地店铺、服务业和个人卖家编写。", "See the two packs": "查看两个版本", "Read a sample script": "先看一段样例脚本", "Pay once, keep forever": "付一次，永久保留", "Download right after checkout": "付款后立即下载", "No subscription, no auto-renewal": "无订阅，不自动续费", "Script #047 · Local services": "脚本 #047 · 本地服务", "“Three things I check before I quote a job”": "《报价之前，我先检查这三件事》", "30–40 seconds · Film at your workplace · No editing skills needed": "30–40 秒 · 在你的工作场所拍 · 不需要剪辑技术", "Hook:": "钩子：", "“Before I give anyone a price, I check these three things first.”": "“给任何人报价之前，我先检查这三件事。”", "Show each check on camera. One sentence per check — keep it plain and specific.": "把每项检查拍给镜头看。每项一句话，讲得实在、具体。", "Close:": "结尾：", "“That’s how the quote stays honest. Questions? Leave them below.”": "“这样报价才实在。有问题？在下面留言。”", "Spreadsheet": "电子表格", "Plain text": "纯文本", "English": "内容为英文", "Everything you need to plan, film and post — in one download": "策划、拍摄、发布要用的东西，一次下载全有", "The pack is a set of files you download and keep. No course to log into, no community to join, no monthly fee. Open a file, pick a script, film it on your phone.": "这个资料包是一组下载后归你保留的文件。没有要登录的课程，没有要加入的社群，没有月费。打开文件，挑一段脚本，用手机拍就行。", "Video prompts": "视频提示词", "Fill-in-the-blank prompts for product demos, before-and-afters, FAQs, behind-the-scenes and customer stories. Each one says what to show, what to say and how long it should run.": "填空式提示词，覆盖产品演示、前后对比、常见问题、幕后花絮和客户故事。每条都写明拍什么、说什么、拍多长。", "Word-for-word scripts": "逐字脚本", "Complete 15–60 second scripts with timestamps: hook, main points, and a calm call to action. Swap in your trade, your town and your offer.": "完整的 15–60 秒脚本，带时间点：钩子、要点、平和的行动号召。把你的行业、城市和优惠换进去就能用。", "Hooks & opening lines": "钩子与开头句", "First-three-seconds openers grouped by goal: get saves, get comments, answer objections, or announce an offer — without clickbait you can’t back up.": "按目标分组的前三秒开头：求收藏、求评论、回应顾虑、宣布优惠——不搞兑现不了的标题党。", "30-day": "30 天", "Posting calendar": "发布日历", "A day-by-day plan that mixes educational, proof and offer videos so your feed never turns into one long advert. Includes rest days.": "逐日计划，把干货、实证和优惠视频搭配好，账号不会变成一条长广告。还留了休息日。", "Captions & calls to action": "文案与行动号召", "Caption templates with space for your details, plus polite CTAs for bookings, enquiries and in-store visits — no pushy sales talk.": "留好填空位置的文案模板，加上预约、咨询、到店的礼貌行动号召——不硬推销。", "Industry mini-packs": "行业小包", "Extra prompts and scripts tailored for restaurants & cafés, salons & beauty, fitness, retail shops, home services, and online sellers. Included in the Complete pack.": "为餐饮咖啡、美容美发、健身、零售店铺、家政服务和网店卖家定制的额外提示词与脚本。包含在完整版里。", "Sample from the pack": "资料包样例", "See exactly what a page looks like before you buy": "买之前，先看清一页到底长什么样", "Every script follows the same simple structure, so you can film without memorising a performance.": "每段脚本都是同一个简单结构，拍摄时不用背台词表演。", "Script example · Retail": "脚本样例 · 零售", "“The question every customer asks us”": "《每个顾客都会问我们的问题》", "0:00 Hook —": "0:00 钩子 —", "“People ask us this every single day, so here’s the honest answer.”": "“这个问题天天有人问，今天给个实在的回答。”", "0:05 Answer —": "0:05 回答 —", "Give the short answer first, then the one detail most people miss.": "先给简短答案，再讲大多数人忽略的那个细节。", "0:25 Proof —": "0:25 实证 —", "Show the product or result on camera while you talk.": "边讲边把产品或效果展示给镜头。", "0:38 Close —": "0:38 结尾 —", "“Still not sure? Come in and we’ll show you in person.”": "“还拿不准？到店来，我们当面给你看。”", "Includes caption text, on-screen text suggestions and a shot list.": "附文案、屏幕字幕建议和镜头清单。", "Prompt example · Any trade": "提示词样例 · 任何行业", "“One mistake, one fix”": "《一个错误，一个修法》", "Film yourself fixing a common mistake in your trade. Open with: “If your [thing] keeps [problem], check this before you pay anyone.” Show the check, show the fix, end with when to call a professional instead.": "拍下你修复本行业一个常见错误的过程。开头这样说：“如果你的【东西】老是【出问题】，花钱请人之前先检查这里。”展示检查、展示修复，最后讲清什么情况该请专业人士。", "Prompts include fill-in blanks, filming notes and a “don’t say this” line to keep claims honest.": "提示词附填空、拍摄说明，还有一句“不要这样说”，保证说法实在。", "How delivery works": "如何交付", "Pay once, download the files, keep them": "付一次，下载文件，永久保留", "Choose your pack": "选择版本", "Pick Starter or Complete below. Both are a single one-time payment in US dollars — there is no subscription and nothing renews.": "在下面选入门版或完整版。两个版本都是美元一次性付款——没有订阅，不会自动续费。", "Check out securely": "安全结账", "Payment is handled by our checkout provider. We never see or store your card details on this website.": "付款由我们的结账服务商处理。本站不会看到或保存你的银行卡信息。", "Download instantly": "立即下载", "As soon as payment is confirmed, you get a download link on screen and by email. The pack arrives as a ZIP containing PDF, spreadsheet and plain-text files.": "付款一确认，页面上就会出现下载链接，同时发到你的邮箱。资料包是一个 ZIP 压缩包，内含 PDF、电子表格和纯文本文件。", "Two packs. One payment. No subscription.": "两个版本。一次付款。没有订阅。", "Prices are in US dollars (USD). This is a one-time purchase of digital files — you will not be charged again, and there is nothing to cancel.": "价格以美元（USD）计价。这是一次性购买数字文件——不会再扣第二次，也没有什么需要取消的。", "Starter": "入门版 Starter", "For owners posting their first videos.": "适合刚开始发视频的老板。", "USD, one-time": "美元，一次性", "One-time payment · No auto-renewal": "一次性付款 · 不自动续费", "120 video prompts": "120 条视频提示词", "40 word-for-word scripts": "40 段逐字脚本", "100 hooks & opening lines": "100 条钩子与开头句", "30-day posting calendar": "30 天发布日历", "PDF + spreadsheet + plain text": "PDF + 电子表格 + 纯文本", "Licensed for one business": "授权一个商家使用", "Buy now": "立即购买", "Instant download after payment · 14-day refund policy": "付款后立即下载 · 14 天退款政策", "Most complete": "内容最全", "Complete": "完整版 Complete", "The full library, plus industry packs and extras.": "完整资料库，外加行业小包和附加内容。", "Everything in Starter": "包含入门版全部内容", "300 prompts & 120 scripts in total": "共 300 条提示词、120 段脚本", "200+ hooks & 150 caption templates": "200+ 条钩子、150 个文案模板", "6 industry mini-packs": "6 个行业小包", "Shot lists & filming checklists": "镜头清单与拍摄检查表", "Repurposing guide: one video, five posts": "一稿多用指南：一条视频变五条帖子", "Compare": "对比", "Starter · $19": "入门版 · $19", "Complete · $39": "完整版 · $39", "Included": "包含", "6 packs": "6 个小包", "Caption templates": "文案模板", "Payment": "付款方式", "One-time · No subscription · No auto-renewal": "一次性 · 无订阅 · 不自动续费", "Please read before you buy": "购买前请先看这里", "Parts of this pack were drafted with AI assistance and then edited and organised by a human. The prompts and scripts are templates and examples for you to adapt to your own business. They are provided for general information only and do not guarantee views, followers, customers or income. Your results depend on your market, your offer and how consistently you post. Always check that anything you publish is accurate and complies with the rules of the platform you post on.": "本资料包的部分内容由 AI 辅助起草，再经人工编辑整理。提示词和脚本是供你按自己生意改编的模板与示例，仅作一般参考，不保证播放量、粉丝、客户或收入。实际效果取决于你的市场、你的产品和发布是否持续。发布任何内容前，请自行核对是否准确、是否符合所发平台的规则。", "Questions, answered plainly": "常见问题，实在回答", "What exactly do I receive?": "我到底能收到什么？", "A ZIP file containing the pack in three formats: PDF (for reading and printing), a spreadsheet (for planning and ticking off posts), and plain-text files (for copy-and-paste into your notes or teleprompter app). It is a digital download — nothing is shipped by post.": "一个 ZIP 压缩包，内含三种格式：PDF（阅读和打印）、电子表格（做计划、打勾记录发布）、纯文本文件（复制粘贴到笔记或提词器应用）。这是数字下载——不寄任何实物。", "How do I get the files after paying?": "付完款怎么拿到文件？", "Immediately after your payment is confirmed, a download link appears on screen and is also sent to the email address you use at checkout. If the email does not arrive within a few minutes, check your spam folder, then contact us and we will resend it.": "付款确认后，页面上立即出现下载链接，同时发到你结账时用的邮箱。如果几分钟内没收到邮件，先看垃圾邮件箱，再联系我们重发。", "Is this a subscription?": "这是订阅吗？", "No. Starter ($19) and Complete ($39) are each a single one-time payment. There is no membership, no auto-renewal and nothing to cancel. The files are yours to keep.": "不是。入门版（$19）和完整版（$39）都是一次性付款。没有会员、没有自动续费、没有要取消的东西。文件归你永久保留。", "Do I need any special software or AI tools?": "需要特殊软件或 AI 工具吗？", "No. The scripts are written to be filmed on a phone and edited in any free editor, or posted as-is. The prompts also work as starting points in AI tools if you use them, but no AI subscription is required.": "不需要。脚本就是按手机拍摄写的，用任何免费剪辑软件都能剪，也可以直接发。提示词也能当 AI 工具的起点，但不要求订阅任何 AI 服务。", "Can I use this for my clients or resell it?": "能拿去给客户用，或者转卖吗？", "Each purchase is licensed for one business — your own. You may adapt the scripts and publish the resulting videos anywhere. You may not resell, share, upload or redistribute the pack files themselves, or use one purchase to supply multiple separate businesses. See the Terms of Service for the full licence.": "每次购买只授权一个商家——你自己的。你可以改编脚本，把拍好的视频发到任何地方。但不能转卖、分享、上传或再分发资料包文件本身，也不能用一次购买供应多个不同的商家。完整授权条款见《服务条款》。", "Will this guarantee me views or sales?": "能保证播放量或销量吗？", "No, and you should be careful with anyone who promises that. This pack saves you planning time and gives you proven structures to follow. It cannot guarantee traffic, followers or income.": "不能，谁向你保证这个都要小心。这个资料包省的是你的策划时间，给你的是可照着用的成熟结构。它不保证流量、粉丝或收入。", "What if it is not right for me?": "不适合我怎么办？", "Email us within 14 days of purchase and we will refund you to your original payment method. See the Refund Policy for details.": "购买后 14 天内发邮件给我们，我们会按原付款方式退款。详情见《退款政策》。", "What language is the pack in?": "资料包是什么语言？", "The pack is written in English. The structures translate well, but the scripts themselves are English text.": "资料包内容为英文。结构方便转译，但脚本本身是英文文本。", "← Back to the product": "← 返回产品页", "Terms of Service": "服务条款", "Last updated: December 27, 2026": "最后更新：2026 年 12 月 27 日", "These Terms of Service (“Terms”) govern your purchase and use of the Short-Form Video Prompt & Script Pack for Small Businesses (the “Pack”), sold by FrameScript (“we”, “us”). By purchasing or downloading the Pack, you agree to these Terms. If you do not agree, please do not purchase the Pack.": "本《服务条款》（以下简称“本条款”）适用于你购买和使用由 FrameScript（以下简称“我们”）销售的《小商家短视频提示词与脚本包》（以下简称“资料包”）。购买或下载资料包即表示你同意本条款。如不同意，请不要购买。", "1. The product": "1. 产品", "The Pack is a digital product consisting of downloadable files (PDF, spreadsheet and plain-text formats) containing video prompts, scripts, hooks, caption templates and planning material for short-form video. It is offered in two editions: Starter ($19 USD) and Complete ($39 USD). The contents of each edition are listed on the pricing section of this website.": "资料包是数字产品，由可下载文件组成（PDF、电子表格和纯文本格式），包含短视频提示词、脚本、钩子、文案模板和策划材料。共两个版本：入门版（19 美元）和完整版（39 美元）。各版本内容见本网站价格部分。", "2. One-time payment, no subscription": "2. 一次性付款，无订阅", "Each edition is sold for a single one-time payment in US dollars. There is no subscription, membership or auto-renewal, and you will not be charged again unless you make a separate purchase. Prices may change for future buyers; a price change does not affect a purchase you have already made.": "每个版本均为美元一次性付款。没有订阅、会员或自动续费；除非你另行购买，否则不会再次扣款。未来价格可能调整，但不影响你已完成的购买。", "3. Digital delivery": "3. 数字交付", "The Pack is delivered digitally. After your payment is confirmed by our checkout provider, you will be given a download link on screen and by email to the address you provide at checkout. No physical goods are shipped. Please download and back up your files promptly; if your link expires or you lose the files, contact us with your order email and we will resend access.": "资料包以数字方式交付。结账服务商确认付款后，页面上会给出下载链接，并发送到你结账时填写的邮箱。不寄送任何实物。请及时下载并备份文件；如链接过期或文件丢失，用订单邮箱联系我们，我们会重发。", "4. Licence": "4. 授权", "read, print and store the files for your own business use;": "为你自己的生意阅读、打印和保存文件；", "adapt the prompts and scripts and publish the resulting videos and posts on any platform, including for commercial purposes for that one business.": "改编提示词和脚本，把做好的视频和帖子发到任何平台，包括用于该商家的商业用途。", "You may not:": "你不得：", "resell, sublicense, share, upload, publish or redistribute the Pack files, in whole or in part, whether free or for payment;": "转卖、转授权、分享、上传、发布或再分发资料包文件的全部或部分，无论免费还是收费；", "use one purchase to supply content for multiple separate businesses or for clients as a service;": "用一次购买为多个不同的商家供应内容，或作为服务提供给客户；", "claim the Pack’s templates themselves as your own product.": "把资料包的模板本身冒充为你自己的产品。", "If you need a licence covering more than one business, contact us before purchasing.": "如需覆盖多个商家的授权，请在购买前联系我们。", "5. AI-assisted content and no guarantee of results": "5. AI 辅助内容与不保证效果", "Parts of the Pack were drafted with AI assistance and then edited and organised by a human. The material is provided as templates and general information only. It does not guarantee views, followers, engagement, customers, sales or income, and it is not professional, legal, financial or marketing advice for your specific situation. You are responsible for checking that anything you publish is accurate, lawful and compliant with the rules of the platform you post on.": "资料包的部分内容由 AI 辅助起草，再经人工编辑整理。材料仅作模板和一般参考，不保证播放量、粉丝、互动、客户、销量或收入，也不构成针对你具体情况的专业、法律、财务或营销建议。你有责任核对所发布内容是否准确、合法，并符合所发平台的规则。", "6. Refunds": "6. 退款", "Our Refund Policy forms part of these Terms. In summary: if the Pack is not right for you, email us within 14 days of purchase and we will refund you to your original payment method. When a refund is issued, your licence to use the Pack ends and you must delete your copies of the files.": "我们的《退款政策》是本条款的一部分。简言之：如资料包不适合你，在购买后 14 天内发邮件给我们，我们按原付款方式退款。退款后，你使用资料包的授权终止，须删除你的文件副本。", "7. Acceptable use": "7. 合理使用", "You agree not to use the Pack to create content that is unlawful, deceptive, or that infringes the rights of others. We may revoke the licence of a buyer who redistributes the Pack or uses it in breach of these Terms.": "你同意不使用资料包制作违法、欺骗或侵犯他人权利的内容。对再分发资料包或违反本条款使用的买家，我们可以撤销其授权。", "8. Availability and changes": "8. 可用性与变更", "We may update the Pack’s contents over time to correct errors or improve quality. Updates to an edition you have purchased will be made available to you at no extra charge where reasonably possible. We may also update these Terms; the version published on this page at the time of your purchase applies to that purchase.": "我们可能不时更新资料包内容以纠正错误或提升质量。你已购买版本的更新，在合理可行的情况下免费提供。我们也可能更新本条款；你购买时本页公布的版本适用于该次购买。", "9. Limitation of liability": "9. 责任限制", "To the fullest extent permitted by law, our total liability arising from your purchase is limited to the amount you paid for the Pack. Nothing in these Terms limits liability that cannot be limited by law, or affects your statutory consumer rights.": "在法律允许的最大范围内，我们因你的购买承担的总责任以你为资料包支付的金额为限。本条款不限制法律规定不得限制的责任，也不影响你的法定消费者权利。", "10. Contact": "10. 联系我们", "Privacy Policy": "隐私政策", "This Privacy Policy explains what personal information FrameScript (“we”, “us”) collects when you visit this website or buy the Short-Form Video Prompt & Script Pack for Small Businesses, and how we use it. We keep this simple: we collect as little as possible.": "本《隐私政策》说明你访问本网站或购买《小商家短视频提示词与脚本包》时，FrameScript（以下简称“我们”）收集哪些个人信息以及如何使用。原则很简单：能少收就少收。", "1. What this website collects": "1. 本网站收集什么", "This website has no accounts, no sign-up forms and no comment sections. Browsing these pages does not require you to give us any personal information. We do not run advertising trackers on this site.": "本网站没有账号、没有注册表单、没有评论区。浏览这些页面不需要你提供任何个人信息。本站不运行广告追踪器。", "2. What we receive when you buy": "2. 你购买时我们收到什么", "Payments are processed by our third-party checkout provider. When you check out, the provider collects the information needed to take payment (such as your name, email address and payment details) under its own privacy policy. We never see or store your full card number. We receive from the provider only what we need to fulfil your order: your name, email address, the product purchased, the amount paid and the order reference.": "付款由第三方结账服务商处理。结账时，服务商按其自身的隐私政策收集收款所需信息（如你的姓名、邮箱和付款信息）。我们看不到、也不保存你的完整卡号。我们从服务商处只收到完成订单所需的信息：你的姓名、邮箱、所购产品、付款金额和订单编号。", "3. How we use your information": "3. 我们如何使用你的信息", "to deliver your download link and order confirmation;": "发送下载链接和订单确认；", "to resend access if you lose your files;": "在你丢失文件时重发下载权限；", "to answer support questions you send us;": "回答你发来的客服问题；", "to process refunds and keep the accounting records the law requires;": "处理退款并保存法律要求的账目记录；", "to prevent fraud and abuse, such as unauthorised redistribution of the Pack.": "防止欺诈和滥用，例如未经授权再分发资料包。", "We do not sell your personal information. We do not add buyers to a marketing mailing list unless you separately ask us to.": "我们不出售你的个人信息。除非你另行要求，否则不会把买家加入营销邮件名单。", "4. Email": "4. 邮件", "If you email us for support, we keep your message and email address for as long as needed to resolve your question and for our records. Transactional emails (order confirmation, download link, refund notice) are sent because they are necessary to complete your purchase.": "如果你发邮件求助，我们会保留你的留言和邮箱，保留时间以解决问题和留档所需为限。交易类邮件（订单确认、下载链接、退款通知）是完成购买所必需的，因此会发送。", "5. Cookies": "5. Cookie", "This website does not set advertising or analytics cookies. Our checkout provider may set cookies on its own checkout pages that are necessary to process payment securely; those are governed by the provider’s privacy policy.": "本网站不设置广告或分析 Cookie。结账服务商可能在其结账页面设置安全处理付款所必需的 Cookie，受其隐私政策约束。", "6. Sharing": "6. 信息共享", "We share personal information only with the service providers needed to run the store — principally our checkout/payment provider and our email provider — and where required by law. We do not share your information with advertisers or data brokers.": "我们只与运营商店所必需的服务商共享个人信息——主要是结账/付款服务商和邮件服务商——以及法律要求时。我们不与广告商或数据经纪商共享你的信息。", "7. Retention": "7. 保留期限", "Order records are kept for as long as required for tax and accounting purposes. Support emails are kept only as long as reasonably needed. You may ask us to delete your information sooner where the law allows (see Section 8).": "订单记录按税务和会计要求保留。客服邮件只保留合理所需的时间。在法律允许时，你可以要求提前删除你的信息（见第 8 节）。", "8. Your rights": "8. 你的权利", "9. Children": "9. 未成年人", "The Pack is intended for business owners and is not directed at children. We do not knowingly collect personal information from children.": "资料包面向商家经营者，不面向儿童。我们不会故意收集儿童的个人信息。", "10. Changes to this policy": "10. 本政策的变更", "If we change this policy, we will publish the updated version on this page and revise the date at the top. Material changes will not apply retroactively to orders already placed.": "如本政策变更，我们会在本页公布更新版并修改顶部日期。重大变更不追溯适用于已完成的订单。", "11. Contact": "11. 联系我们", "Refund Policy": "退款政策", "14-day refund": "14 天退款", "How to request a refund": "如何申请退款", "Email us from the address you used at checkout, or include your order reference.": "用你结账时的邮箱发邮件给我们，或附上订单编号。", "We will confirm your order and process the refund through our checkout provider.": "我们核实订单后，通过结账服务商处理退款。", "Refunds are returned to the original payment method. How long the money takes to appear depends on your bank or card issuer.": "退款退回原付款方式。到账时间取决于你的银行或发卡机构。", "After a refund": "退款之后", "Once a refund is issued, your licence to use the Pack ends. Please delete your copies of the files and stop using the material in new content. Videos you already published before the refund do not need to be taken down.": "退款后，你使用资料包的授权终止。请删除文件副本，不再把材料用于新内容。退款前已发布的视频无需下架。", "Faulty or inaccessible files": "文件损坏或无法下载", "If your download link does not work or a file is corrupted, contact us first — we will resend access or a corrected file. If we cannot fix the problem, you may choose a full refund regardless of the 14-day window.": "如下载链接失效或文件损坏，先联系我们——我们会重发下载权限或修正后的文件。如我们无法解决，你可以选择全额退款，不受 14 天期限限制。", "Abuse": "滥用", "We may decline refund requests that show a pattern of abuse, such as repeatedly buying, downloading and refunding the same product. This does not affect your statutory consumer rights.": "对表现出滥用模式的退款申请（如反复购买、下载、退款同一产品），我们可能拒绝。这不影响你的法定消费者权利。", "Contact": "联系我们", "Ready-to-film prompts and scripts for owners who would rather run their business than brainstorm content.": "现成的拍摄提示词和脚本，给宁愿专心做生意、不想天天想内容的老板。", "Product": "产品", "Sample script": "样例脚本", "Legal & support": "条款与客服", "Digital download · One-time payment · No subscription": "数字下载 · 一次性付款 · 无订阅"};
+  var SPECIAL = {"i18n-h1": "给<span class=\"hl\">小商家</span>的短视频提示词与脚本包", "i18n-licence-intro": "购买资料包后，我们授予你一项非独占、不可转让的授权，供你拥有或经营的<strong>一个商家</strong>使用。在此授权下你可以：", "i18n-terms-contact": "对本条款有疑问，请发邮件至 <a href=\"mailto:chaol4153@gmail.com\">chaol4153@gmail.com</a>。", "i18n-privacy-rights": "根据你所在地区，你可能有权查阅、更正、导出或删除你的个人信息，并反对某些使用方式。如需行使这些权利，请用结账时的邮箱发邮件至 <a href=\"mailto:chaol4153@gmail.com\">chaol4153@gmail.com</a>，我们会在合理时间内回复。", "i18n-privacy-contact": "隐私问题请发邮件至 <a href=\"mailto:chaol4153@gmail.com\">chaol4153@gmail.com</a>。", "i18n-refund-intro": "如果《小商家短视频提示词与脚本包》不适合你，请在<strong>购买后 14 天内</strong>发邮件至 <a href=\"mailto:chaol4153@gmail.com\">chaol4153@gmail.com</a>，我们将按原付款方式全额退款。你无需说明理由，不过告诉我们哪里不合适有助于改进资料包。", "i18n-refund-contact": "退款申请与问题：<a href=\"mailto:chaol4153@gmail.com\">chaol4153@gmail.com</a>。", "i18n-copyright": "&copy; <span id=\"year\">2026</span> FrameScript。保留所有权利。"};
+  var ARIA = {"FrameScript home": "FrameScript 首页", "Main": "主导航", "Preview of a script page from the pack": "资料包脚本页预览", "Compare Starter and Complete": "入门版与完整版对比", "Legal and support": "条款与客服", "Language / 语言": "语言 / Language"};
+  var TITLES = {
+    zh: { home: "FrameScript — 小商家短视频提示词与脚本包", terms: "服务条款 — FrameScript", privacy: "隐私政策 — FrameScript", "refund-policy": "退款政策 — FrameScript" },
+    en: { home: "FrameScript — Short-Form Video Prompt & Script Pack for Small Businesses", terms: "Terms of Service — FrameScript", privacy: "Privacy Policy — FrameScript", "refund-policy": "Refund Policy — FrameScript" }
+  };
+  var DESC = {
+    zh: "小商家短视频提示词与脚本包——现成的提示词、脚本、钩子和发布计划。一次性购买，付款后立即下载。",
+    en: "Short-Form Video Prompt & Script Pack for Small Businesses — ready-to-use prompts, scripts, hooks and posting plans. One-time purchase, instant digital download."
+  };
   var views = ["home", "terms", "privacy", "refund-policy"];
   var anchors = ["inside", "sample", "delivery", "pricing", "faq"];
+  var lang = "zh";
+  try {
+    if (new URLSearchParams(location.search).get("lang") === "en") lang = "en";
+  } catch (e) {}
+
+  // Collect translatable text nodes once, keeping the English originals.
+  var nodes = [];
+  var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+    acceptNode: function (n) {
+      var p = n.parentElement;
+      if (!p || p.closest("script,style,[data-no-i18n]")) return NodeFilter.FILTER_REJECT;
+      for (var id in SPECIAL) { if (p.closest("#" + id)) return NodeFilter.FILTER_REJECT; }
+      return n.nodeValue.trim() ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+    }
+  });
+  while (walker.nextNode()) nodes.push({ node: walker.currentNode, orig: walker.currentNode.nodeValue });
+
+  var specialOrig = {};
+  Object.keys(SPECIAL).forEach(function (id) {
+    var el = document.getElementById(id);
+    if (el) specialOrig[id] = el.innerHTML;
+  });
+  var ariaEls = [];
+  document.querySelectorAll("[aria-label]").forEach(function (el) {
+    ariaEls.push({ el: el, orig: el.getAttribute("aria-label") });
+  });
+
+  function currentView() {
+    var hash = (location.hash || "#home").replace("#", "");
+    return views.indexOf(hash) !== -1 ? hash : "home";
+  }
+
+  function setLang(next) {
+    lang = next;
+    document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+    nodes.forEach(function (item) {
+      if (lang === "en") { item.node.nodeValue = item.orig; return; }
+      var key = item.orig.trim().replace(/\s+/g, " ");
+      if (ZH[key]) {
+        item.node.nodeValue = item.orig.replace(item.orig.trim(), ZH[key]);
+      } else {
+        item.node.nodeValue = item.orig;
+      }
+    });
+    Object.keys(SPECIAL).forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) el.innerHTML = lang === "zh" ? SPECIAL[id] : specialOrig[id];
+    });
+    ariaEls.forEach(function (item) {
+      item.el.setAttribute("aria-label", lang === "zh" && ARIA[item.orig] ? ARIA[item.orig] : item.orig);
+    });
+    var meta = document.getElementById("meta-desc");
+    if (meta) meta.setAttribute("content", DESC[lang]);
+    document.getElementById("lang-zh").setAttribute("aria-pressed", String(lang === "zh"));
+    document.getElementById("lang-en").setAttribute("aria-pressed", String(lang === "en"));
+    document.title = TITLES[lang][currentView()];
+    var yearEl = document.getElementById("year");
+    if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+  }
 
   function show(view) {
     views.forEach(function (v) {
@@ -660,30 +743,23 @@
     if (views.indexOf(hash) !== -1 && hash !== "home") {
       show(hash);
       window.scrollTo(0, 0);
-      document.title = {
-        "terms": "Terms of Service — FrameScript",
-        "privacy": "Privacy Policy — FrameScript",
-        "refund-policy": "Refund Policy — FrameScript"
-      }[hash];
     } else {
       show("home");
-      document.title = "FrameScript — Short-Form Video Prompt & Script Pack for Small Businesses";
       if (anchors.indexOf(hash) !== -1) {
         var target = document.getElementById(hash);
-        if (target) {
-          requestAnimationFrame(function () { target.scrollIntoView(); });
-        }
+        if (target) requestAnimationFrame(function () { target.scrollIntoView(); });
       } else if (hash === "home" || hash === "") {
         window.scrollTo(0, 0);
       }
     }
+    document.title = TITLES[lang][currentView()];
   }
 
+  document.getElementById("lang-zh").addEventListener("click", function () { setLang("zh"); });
+  document.getElementById("lang-en").addEventListener("click", function () { setLang("en"); });
   window.addEventListener("hashchange", route);
+  setLang(lang);
   route();
-
-  var yearEl = document.getElementById("year");
-  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 })();
 </script>
 </body>
